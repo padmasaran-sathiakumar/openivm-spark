@@ -37,7 +37,9 @@
       }
     }
   },
-  "mounts": ["source=/var/run/docker.sock,target=/var/run/docker.sock,type=bind"],
+  "mounts": [
+    "source=/var/run/docker.sock,target=/var/run/docker.sock,type=bind"
+  ],
   "overrideCommand": false,
   "postCreateCommand": "bash .devcontainer/scripts/post-create.sh",
   "remoteEnv": {
@@ -55,5 +57,10 @@
   ],
   "updateRemoteUserUID": true,
   "workspaceFolder": "/workspaces/openivm-spark",
-  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/openivm-spark,type=bind,consistency=cached"
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/openivm-spark,type=bind,consistency=cached",
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    }
+  }
 }
